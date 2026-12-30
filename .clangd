@@ -1,0 +1,17 @@
+If:
+  PathMatch: .*\.h
+CompileFlags:
+  Add: [-xc-header]
+---
+Diagnostics:
+  ClangTidy:
+    Add: [clang-analyzer-*]
+    FastCheckFilter: Strict
+---
+If:
+  PathMatch: .*\.c
+CompileFlags:
+  Add: [-std=c23]
+---
+Documentation:
+  CommentFormat: Doxygen

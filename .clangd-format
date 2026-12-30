@@ -1,0 +1,22 @@
+Language: C
+
+IndentWidth: 4
+UseTab: Never
+ColumnLimit: 100
+
+BreakBeforeBraces: Allman
+
+PointerAlignment: Right
+AlignAfterOpenBracket: Align
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: None
+AllowShortBlocksOnASingleLine: Never
+IndentCaseLabels: false
+SpaceBeforeParens: ControlStatements
+AlignTrailingComments: true
+InsertBraces: true
+ReflowComments: Always
+SpacesInLineCommentPrefix:
+  Minimum: 1
+  Maximum: 1
