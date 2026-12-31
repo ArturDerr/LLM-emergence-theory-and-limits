@@ -1,4 +1,3 @@
-#include <math.h>
 #include <stdio.h>
 #include "./lib/scaling_law.h"
 
@@ -15,7 +14,7 @@ int main(void)
     const double D = 5e10;
 
     for (double N = 1e8; N <= 1e11; N *= 10.0) {
-        double loss = scaling_law(&law, N, D);
+        double loss = compute_loss(&law, N, D);
 
         printf("N = %.0f, D = %.0f, Loss = %.6f\n", N, D, loss);
     }
